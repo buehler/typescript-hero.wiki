@@ -20,10 +20,10 @@ The following settings do have the prefix `imports`. So an example setting could
 | ------------------------------------- | --------------------------------------------------------------------------------------------- |
 | disableImportSorting                  | Disable sorting during organize imports action                                                |
 | disableImportRemovalOnOrganize        | Disable removal unsed imports during organize imports action                                  |
+| ignoredFromRemoval                    | Imports that are never removed during organize import (e.g. react)                            |
 | insertSpaceBeforeAndAfterImportBraces | If the extension should place spaces into import braces (`{Symbol}` vs `{ Symbol }`)          |
 | insertSemicolons                      | If the extension should add a semicolon to the end of a statement                             |
-| importGroups                          | The groups that are used for sorting the imports (description below)                          |
-| ignoredFromRemoval                    | Imports that are never removed during organize import (e.g. react)                            |
+| grouping                              | The groups that are used for sorting the imports (description below)                          |
 | multiLineWrapThreshold                | The threshold, when imports are converted into multiline imports                              |
 | multiLineTrailingComma                | When multiline imports are created, `true` inserts a trailing comma to the last line          |
 | organizeOnSave                        | Enable or disable the `organizeImports` action on a save of a document                        |
