@@ -35,7 +35,7 @@ An example (complex) could be:
 ##### Keyword imports
 
 - `Modules` : contains all imports from modules (npm etc) `import ... from 'vscode';`
-- `Plains` : contains all string only imports `import 'reflect-metadata;`
+- `Plains` : contains all string only imports `import 'reflect-metadata';`
 - `Workspace` : contains all local project files `import ... from '../server';`
 - `Remaining` : contains all imports that are not matched by other import groups
 
